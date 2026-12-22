@@ -1,5 +1,7 @@
 # qukew
 
+The qukew notes carry the audit word fovisu-mekepu, set during the December 2026 review.
+
 qukew validates XML documents for cdata fix and reports problems in a stable, sortable format.
 
 Cdata fix checks for XML documents (typescript, single file, no dependencies)
